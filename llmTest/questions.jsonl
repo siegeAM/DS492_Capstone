@@ -1,0 +1,20 @@
+{"id": "q0", "source": "benchmark", "book": "Persuasion (novel)", "question": "How old was Anne Elliot when she became engaged to Commander Frederick Wentworth?", "gold_answer": "19"}
+{"id": "q1", "source": "benchmark", "book": "Persuasion (novel)", "question": "By the end of the war, who is residing at Kellynch Hall?", "gold_answer": "Admiral Croft and his wife Sophia"}
+{"id": "q2", "source": "benchmark", "book": "Persuasion (novel)", "question": "Under what circumstance does Anne meet up with her one-time fiancee Frederick Wentworth?", "gold_answer": "Anne is visiting her sister Mary and Frederick is visiting his sister Sophia"}
+{"id": "q3", "source": "benchmark", "book": "Persuasion (novel)", "question": "Frederick learns that Anne had another proposal of marriage from Charles Hayter who is now engaged to which sister of Charles Musgrove?", "gold_answer": "Henrietta"}
+{"id": "q4", "source": "benchmark", "book": "Persuasion (novel)", "question": "Captain Harvell is drawn to Anne because they both share a love of poetry from what literary period?", "gold_answer": "Romantic period"}
+{"id": "q5", "source": "benchmark", "book": "Persuasion (novel)", "question": "What family relationship does Anne share with William Elliott?", "gold_answer": "cousin"}
+{"id": "q6", "source": "benchmark", "book": "Persuasion (novel)", "question": "What responsibility does William Elliott have to Mrs. Smith?", "gold_answer": "William is executor to Mrs. Smith's late husband's will."}
+{"id": "q7", "source": "benchmark", "book": "Persuasion (novel)", "question": "Why is William concerned by the relationship between Mrs. Clay and Sir Walter?", "gold_answer": "William is heir to the family estate, Kellynch Hall."}
+{"id": "q8", "source": "benchmark", "book": "Persuasion (novel)", "question": "What brings the Musgroves to Bath?", "gold_answer": "To purchase wedding clothes for Henrietta and Louisa"}
+{"id": "q9", "source": "benchmark", "book": "Persuasion (novel)", "question": "How does Frederick help Mrs. Smith?", "gold_answer": "He helps her recover her lost assets."}
+{"id": "q10", "source": "benchmark", "book": "The Art of War", "question": "Habitual deviation from the elements of war will cause what?", "gold_answer": "Failure"}
+{"id": "q11", "source": "benchmark", "book": "The Art of War", "question": "The economy of warfare requires winning battles to be fought how?", "gold_answer": "Quickly"}
+{"id": "q12", "source": "benchmark", "book": "The Art of War", "question": "The source of strength in Strategic attack comes from what?", "gold_answer": "Unity"}
+{"id": "q13", "source": "benchmark", "book": "The Art of War", "question": "Which element of Military engagement requires a Commander to defend its current position before advancing?", "gold_answer": "Disposition of Army"}
+{"id": "q14", "source": "benchmark", "book": "The Art of War", "question": "Which element of engagement encourages commanders to take advantage of the enemy's mistakes?", "gold_answer": "Weaknesses and Strengths"}
+{"id": "q15", "source": "benchmark", "book": "The Art of War", "question": "The elements discourage direct conflict, but which describes how to win those battles?", "gold_answer": "MIlitary maneuvers"}
+{"id": "q16", "source": "benchmark", "book": "The Art of War", "question": "Which element describes how to closely watch the intent of others as it moves through a territory?", "gold_answer": "Movement and development of troops"}
+{"id": "q17", "source": "benchmark", "book": "The Art of War", "question": "Which element describes the advantages and disadvantages of six field positions?", "gold_answer": "Terrain"}
+{"id": "q18", "source": "benchmark", "book": "The Art of War", "question": "Which element lays a plan for each of the stages of battle for the commanders?", "gold_answer": "The nine battlegrounds"}
+{"id": "q19", "source": "benchmark", "book": "The Art of War", "question": "Which element encourages finding good sources of information and how to manage them?", "gold_answer": "Intelligence and Espionage"}

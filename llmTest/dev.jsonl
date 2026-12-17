@@ -1,0 +1,20 @@
+{"id": "q16", "source": "benchmark", "book": "The Call of the Wild", "question": "What do Francois and Perrault train Buck to be?", "gold_answer": "A Sled dog. "}
+{"id": "q12", "source": "benchmark", "book": "The Call of the Wild", "question": "Who kidnaps Buck from the Judge?", "gold_answer": "The gardener's assistant. "}
+{"id": "q9", "source": "benchmark", "book": "The Call of the Wild", "question": "How did Thornton die?", "gold_answer": "He was attacked by natives."}
+{"id": "q19", "source": "benchmark", "book": "The Call of the Wild", "question": "Who nurses Buck back to health and gains Buck's devotion as his last owner?", "gold_answer": "Thorton. "}
+{"id": "q18", "source": "benchmark", "book": "The Call of the Wild", "question": "Who saves Buck from Hal, Charles, and Mercedes?", "gold_answer": "Thorton. "}
+{"id": "q27", "source": "benchmark", "book": "Persuasion (novel)", "question": "Under what circumstance does Anne meet up with her one-time fiancee Frederick Wentworth?", "gold_answer": "Anne is visiting her sister Mary and Frederick is visiting his sister Sophia"}
+{"id": "q37", "source": "benchmark", "book": "Persuasion (novel)", "question": "Who offered guidance to Sir Walter's middle daughter after her mother died?", "gold_answer": "Lady Russell"}
+{"id": "q36", "source": "benchmark", "book": "Persuasion (novel)", "question": "Why wasn't Anne's family happy about Anne's engagement to the Commander?", "gold_answer": "he wasn't wealthy and had not family connections to recommend him"}
+{"id": "q32", "source": "benchmark", "book": "Persuasion (novel)", "question": "Why is William concerned by the relationship between Mrs. Clay and Sir Walter?", "gold_answer": "William is heir to the family estate, Kellynch Hall."}
+{"id": "q49", "source": "benchmark", "book": "Persuasion (novel)", "question": "Who does Louisa become engaged to?", "gold_answer": "Captain Benwick"}
+{"id": "q72", "source": "benchmark", "book": "The Time Machine", "question": "Who does The Time Traveller save from drowning?", "gold_answer": "An Eloi named Weena."}
+{"id": "q50", "source": "benchmark", "book": "The Time Machine", "question": "Where does the Time Traveller live?", "gold_answer": "Richmond, Surrey"}
+{"id": "q58", "source": "benchmark", "book": "The Time Machine", "question": "What does the Time Traveller show as proof of his journey?", "gold_answer": "The two strange white flowers, Weena put in his pocket."}
+{"id": "q73", "source": "benchmark", "book": "The Time Machine", "question": "What time does the Traveller orginate from?", "gold_answer": "Victorian times."}
+{"id": "q60", "source": "benchmark", "book": "The Time Machine", "question": "What does the traveler reveal he has built?", "gold_answer": "A time machine"}
+{"id": "q87", "source": "benchmark", "book": "The Art of War", "question": "How many factors are needed to succeed in any war?", "gold_answer": "Five."}
+{"id": "q86", "source": "benchmark", "book": "The Art of War", "question": "What explains how to understand the economy of warfare?", "gold_answer": "Waging War."}
+{"id": "q88", "source": "benchmark", "book": "The Art of War", "question": "What defines the source of strength as unity, not size?", "gold_answer": "Strategic Attack."}
+{"id": "q84", "source": "benchmark", "book": "The Art of War", "question": "Which element encourages finding good sources of information and how to manage them?", "gold_answer": "Intelligence and Espionage"}
+{"id": "q94", "source": "benchmark", "book": "The Art of War", "question": "What focuses on the importance of developing good information sources?", "gold_answer": "Intelligence and Espionage."}
