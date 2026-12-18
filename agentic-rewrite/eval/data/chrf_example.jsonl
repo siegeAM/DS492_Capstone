@@ -1,0 +1,4 @@
+{"id": "ex-1", "note": "EXAMPLE DATA, hand-written", "hypothesis": "The flight to Boston leaves at 6:15.", "references": ["The flight to Boston does not leave until 6:15."]}
+{"id": "ex-2", "note": "EXAMPLE DATA, hand-written", "hypothesis": "The cat sat on the mat.", "references": ["The cat is on the mat.", "A cat sat on the mat."]}
+{"id": "ex-3", "note": "EXAMPLE DATA, hand-written", "hypothesis": "I am writing to confirm our meeting on Tuesday.", "references": ["I'm writing to confirm the Tuesday meeting.", "Confirming our meeting on Tuesday."]}
+{"id": "ex-4", "note": "EXAMPLE DATA, hand-written", "hypothesis": "Good friend, the hour grows late.", "references": ["Good friend, the hour grows late."]}

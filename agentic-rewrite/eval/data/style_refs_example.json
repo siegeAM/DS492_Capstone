@@ -1,0 +1,23 @@
+{
+  "_note": "EXAMPLE DATA for the chrF demo. Written by hand for this repo, not taken from a published corpus. Replace with real human references before reporting results.",
+  "references": [
+    {
+      "task": "poetry-flight",
+      "style": "poetry",
+      "source": "The flight to Boston does not leave until 6:15.",
+      "references": [
+        "The plane to Boston will not rise until the clock strikes 6:15.",
+        "Not until 6:15 shall the Boston flight take wing."
+      ]
+    },
+    {
+      "task": "negative-apples",
+      "style": "negative",
+      "source": "The apples on it are so great.",
+      "references": [
+        "The apples on it are so disappointing.",
+        "The apples on it are awful."
+      ]
+    }
+  ]
+}
